@@ -1,0 +1,8 @@
+Ejercicio de Automatización E2E
+- Se realizo autenticación adicional.
+- Se utilizó modelo pageObject.
+- No hay valores quemados, todos están en archivos de configuracion.
+
+
+Ejercicio de APIS
+- Se valida la respuesta obtenida del web service.
